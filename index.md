@@ -1,14 +1,14 @@
-# Daily Market Movers Watch - 2026-12-03
+# Daily Market Movers Watch - 2026-12-04
 
 ## 📈 Top 5 ETF Gainers
 ### 1. SOXL
-- **Price:** $47.69
-- **Change:** +13.27%
+- **Price:** $47.62
+- **Change:** +13.11%
 - **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
 
 ### 2. HACK
-- **Price:** $141.36
-- **Change:** +9.82%
+- **Price:** $141.38
+- **Change:** +9.84%
 - **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
 
 ### 3. BOIL
@@ -22,8 +22,8 @@
 - **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
 
 ### 5. TECL
-- **Price:** $126.13
-- **Change:** +5.54%
+- **Price:** $126.15
+- **Change:** +5.56%
 - **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
 
 ## 📉 Top 5 ETF Losers
@@ -33,34 +33,34 @@
 - **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
 
 ### 2. SOXS
-- **Price:** $38.79
-- **Change:** -13.12%
+- **Price:** $38.84
+- **Change:** -13.01%
 - **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
 
 ### 3. GBTC
-- **Price:** $40.43
-- **Change:** -11.94%
+- **Price:** $40.44
+- **Change:** -11.91%
 - **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
 
 ### 4. BITO
-- **Price:** $13.90
-- **Change:** -11.83%
+- **Price:** $13.91
+- **Change:** -11.79%
 - **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
 
 ### 5. KOLD
-- **Price:** $26.52
-- **Change:** -8.79%
+- **Price:** $26.51
+- **Change:** -8.84%
 - **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
 
 ## 🏎️ Motorsport & Luxury Watchlist
 ### RACE
-- **Price:** $400.38
-- **Change:** -0.43%
+- **Price:** $400.15
+- **Change:** -0.48%
 - **Analysis:** No major move (>=2%) detected for detailed analysis.
 
 ### VWAGY
-- **Price:** $6.95
-- **Change:** -2.39%
+- **Price:** $6.94
+- **Change:** -2.53%
 - **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
 
 ### FWONK
@@ -69,7 +69,7 @@
 - **Analysis:** No major move (>=2%) detected for detailed analysis.
 
 ### LVMUY
-- **Price:** $85.75
-- **Change:** +0.43%
+- **Price:** $85.82
+- **Change:** +0.52%
 - **Analysis:** No major move (>=2%) detected for detailed analysis.
 
