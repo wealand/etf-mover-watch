@@ -1,75 +1,75 @@
-# Daily Market Movers Watch - 2026-12-11
+# Daily Market Movers Watch - 2026-12-12
 
 ## 📈 Top 5 ETF Gainers
-### 1. UVXY
-- **Price:** $23.35
-- **Change:** +21.05%
+### 1. NRGD
+- **Price:** $15.86
+- **Change:** +13.03%
 - **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
 
-### 2. SOXS
-- **Price:** $54.81
-- **Change:** +15.10%
+### 2. DRIP
+- **Price:** $46.86
+- **Change:** +11.68%
 - **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
 
-### 3. JDST
-- **Price:** $29.94
-- **Change:** +14.62%
+### 3. SOXL
+- **Price:** $33.73
+- **Change:** +10.37%
 - **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
 
-### 4. VIXY
-- **Price:** $22.01
-- **Change:** +14.28%
+### 4. ERY
+- **Price:** $10.15
+- **Change:** +9.73%
 - **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
 
-### 5. DUST
-- **Price:** $42.76
-- **Change:** +13.78%
+### 5. YINN
+- **Price:** $18.86
+- **Change:** +5.36%
 - **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
 
 ## 📉 Top 5 ETF Losers
-### 1. SOXL
-- **Price:** $30.56
-- **Change:** -15.23%
+### 1. NRGU
+- **Price:** $38.21
+- **Change:** -14.37%
 - **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
 
-### 2. TECL
-- **Price:** $78.01
-- **Change:** -15.19%
+### 2. SOXS
+- **Price:** $48.62
+- **Change:** -11.29%
 - **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
 
-### 3. JNUG
-- **Price:** $94.44
-- **Change:** -14.67%
+### 3. GUSH
+- **Price:** $30.04
+- **Change:** -11.26%
 - **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
 
-### 4. NUGT
-- **Price:** $109.66
-- **Change:** -13.69%
+### 4. ERX
+- **Price:** $88.48
+- **Change:** -9.79%
 - **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
 
-### 5. NAIL
-- **Price:** $29.19
-- **Change:** -11.36%
+### 5. XOP
+- **Price:** $157.24
+- **Change:** -5.75%
 - **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
 
 ## 🏎️ Motorsport & Luxury Watchlist
 ### RACE
-- **Price:** $399.76
-- **Change:** -3.26%
-- **Analysis:** No major move (>=2%) detected for detailed analysis.
-
-### VWAGY
-- **Price:** $6.63
-- **Change:** -4.19%
+- **Price:** $409.04
+- **Change:** +2.32%
 - **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
 
+### VWAGY
+- **Price:** $6.75
+- **Change:** +1.81%
+- **Analysis:** No major move (>=2%) detected for detailed analysis.
+
 ### FWONK
-- **Price:** $111.70
-- **Change:** -0.83%
+- **Price:** $112.41
+- **Change:** +0.64%
 - **Analysis:** No major move (>=2%) detected for detailed analysis.
 
 ### LVMUY
-- **Price:** $82.36
-- **Change:** -4.31%
-- **Analysis:** Analysis error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models
+- **Price:** $83.00
+- **Change:** +0.78%
+- **Analysis:** No major move (>=2%) detected for detailed analysis.
 
